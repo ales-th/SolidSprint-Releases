@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T19:14:23.4922047+00:00",
+  "core": {
+    "releases": [
+      {
+        "version": "0.0.3",
+        "prerelease": false,
+        "publishedAt": "2026-12-29T19:11:25+00:00",
+        "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/v0.0.3",
+        "installer": {
+          "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/v0.0.3/SolidSprint-Setup-0.0.3.exe",
+          "sha256": "98345020134a2f137febd9d8805e9ab8e67ac58254079d87c75f72975de308ef",
+          "size": 3160897
+        }
+      },
+      {
+        "version": "0.0.2",
+        "prerelease": false,
+        "publishedAt": "2026-12-29T19:11:55+00:00",
+        "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/v0.0.2",
+        "installer": {
+          "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/v0.0.2/SolidSprint-Setup-0.0.2.exe",
+          "sha256": "0da5789f0a5b9efeb4d8f4c48d5239185ce222538d2e3e8d65ed3bb4cbcab4c2",
+          "size": 3330656
+        }
+      },
+      {
+        "version": "0.0.1",
+        "prerelease": false,
+        "publishedAt": "2026-12-29T19:12:00+00:00",
+        "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/v0.0.1",
+        "installer": {
+          "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/v0.0.1/SolidSprint-Setup-0.0.1.exe",
+          "sha256": "af542a363fdda4f948413fbd535aeb80efbbf5f91af9b875469ecf18730af0d2",
+          "size": 3324924
+        }
+      }
+    ]
+  },
+  "plugins": [
+    {
+      "id": "solidsprint.developer-tools",
+      "name": "Developer tools",
+      "description": "Diagnostic automations and placeholder tiles for testing SolidSprint UI and APIs.",
+      "folder": "developer-tools",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:11:35+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.developer-tools/v1.0.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.developer-tools/v1.0.0/solidsprint.developer-tools-1.0.0.zip",
+            "sha256": "d04204ec0039e9d5e7adb6f0422ff63101463debfb82e1c6fa83ef4fe745f176",
+            "size": 29403
+          }
+        }
+      ]
+    },
+    {
+      "id": "solidsprint.file-tools",
+      "name": "File tools",
+      "description": "Export visible solid bodies and reveal documents in File Explorer.",
+      "folder": "file-tools",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:11:50+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.file-tools/v1.0.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.file-tools/v1.0.0/solidsprint.file-tools-1.0.0.zip",
+            "sha256": "0ef062290ce406ea09aeb651b8f48d457302de9f88f6d774ca6583c889de2d97",
+            "size": 61174
+          }
+        }
+      ]
+    },
+    {
+      "id": "solidsprint.frame-tools",
+      "name": "Frame tools",
+      "description": "Prepare, engrave, and color tubes used in tubular frames.",
+      "folder": "frame-tools",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:11:45+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.frame-tools/v1.0.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.frame-tools/v1.0.0/solidsprint.frame-tools-1.0.0.zip",
+            "sha256": "870ade98c4a41da1907175fb3a8b0354da289602307f92460e4683c639b71085",
+            "size": 44664
+          }
+        }
+      ]
+    },
+    {
+      "id": "solidsprint.image-tools",
+      "name": "Image tools",
+      "description": "Export the active view or drawing with SOLIDWORKS print capture and show the framing guide.",
+      "folder": "image-tools",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:11:40+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.image-tools/v1.0.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.image-tools/v1.0.0/solidsprint.image-tools-1.0.0.zip",
+            "sha256": "89376522237db07218c26e54412aed437e98b67363d2491542c8b4748f4efb33",
+            "size": 15746
+          }
+        }
+      ]
+    },
+    {
+      "id": "solidsprint.topology-tools",
+      "name": "Topology tools",
+      "description": "Evaluate interior lightening pockets for a welded plate and apply a verified cut.",
+      "folder": "topology-tools",
+      "releases": [
+        {
+          "version": "1.0.1",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:09:18+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.topology-tools/v1.0.1",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.topology-tools/v1.0.1/solidsprint.topology-tools-1.0.1.zip",
+            "sha256": "6a9f0d9f2b01a8bce72ffbc8f0eb2236e4a30aeeb4ccc7aaebdf4d72dd1d5efb",
+            "size": 90880
+          }
+        },
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "publishedAt": "2026-12-29T19:11:31+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.topology-tools/v1.0.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.topology-tools/v1.0.0/solidsprint.topology-tools-1.0.0.zip",
+            "sha256": "e52aa8c11822c6c9b4ff82c6dd759698d82673494eebede71c39f10566d428e6",
+            "size": 90908
+          }
+        }
+      ]
+    }
+  ]
+}
