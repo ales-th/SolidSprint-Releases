@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T23:48:01.6338665+00:00",
+  "generatedAt": "2027-01-01T23:49:22.609548+00:00",
   "core": {
     "releases": [
       {
@@ -135,9 +135,22 @@
     {
       "id": "solidsprint.file-tools",
       "name": "File tools",
-      "description": "Export visible solid bodies and reveal documents in File Explorer.",
+      "description": "Export active documents and visible solid bodies, and reveal documents in File Explorer.",
       "folder": "file-tools",
       "releases": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "publishedAt": "2027-01-01T23:47:51+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.file-tools/v1.1.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.file-tools/v1.1.0/solidsprint.file-tools-1.1.0.zip",
+            "sha256": "3c07b3377c5a06101538e1d967d4debcc785a9570d6802f2a25d0054f2ea7dd9",
+            "size": 66015
+          }
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -172,6 +185,19 @@
       "description": "Prepare, engrave, and color tubes used in tubular frames.",
       "folder": "frame-tools",
       "releases": [
+        {
+          "version": "1.0.2",
+          "prerelease": false,
+          "publishedAt": "2027-01-01T23:48:22+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.frame-tools/v1.0.2",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.frame-tools/v1.0.2/solidsprint.frame-tools-1.0.2.zip",
+            "sha256": "f65261d2299feeb0fae6d3af94dc89c531534585247259ff662b14ba1ab32d36",
+            "size": 45701
+          }
+        },
         {
           "version": "1.0.1",
           "prerelease": false,
@@ -240,6 +266,19 @@
       "description": "Review part definitions and inspect sketches that are not fully defined.",
       "folder": "review-tools",
       "releases": [
+        {
+          "version": "1.1.0",
+          "prerelease": false,
+          "publishedAt": "2027-01-01T23:48:16+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.review-tools/v1.1.0",
+          "minSolidSprintVersion": "0.1.0",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.review-tools/v1.1.0/solidsprint.review-tools-1.1.0.zip",
+            "sha256": "769bd45875ea5976101b48eef8ce715544b238d08620d7a1a94c824ab5bc0cb0",
+            "size": 34281
+          }
+        },
         {
           "version": "1.0.0",
           "prerelease": false,
