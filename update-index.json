@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T20:33:50.3203214+00:00",
+  "generatedAt": "2027-01-01T21:14:29.3125+00:00",
   "core": {
     "releases": [
       {
@@ -53,9 +53,22 @@
     {
       "id": "solidsprint.developer-tools",
       "name": "Developer tools",
-      "description": "Diagnostic automations, under-defined sketch highlights, and placeholder tiles.",
+      "description": "Diagnostic automations and placeholder tiles for developing SolidSprint.",
       "folder": "developer-tools",
       "releases": [
+        {
+          "version": "1.2.0",
+          "prerelease": false,
+          "publishedAt": "2027-01-01T21:13:22+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.developer-tools/v1.2.0",
+          "minSolidSprintVersion": "0.0.2",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.developer-tools/v1.2.0/solidsprint.developer-tools-1.2.0.zip",
+            "sha256": "7f3dac3ddc4442e32e87c3e61dac74f08a08a9ca787900393b391748e62e5215",
+            "size": 29441
+          }
+        },
         {
           "version": "1.1.1",
           "prerelease": false,
@@ -195,6 +208,27 @@
             "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.image-tools/v1.0.0/solidsprint.image-tools-1.0.0.zip",
             "sha256": "89376522237db07218c26e54412aed437e98b67363d2491542c8b4748f4efb33",
             "size": 15746
+          }
+        }
+      ]
+    },
+    {
+      "id": "solidsprint.review-tools",
+      "name": "Review tools",
+      "description": "Review part definitions and inspect sketches that are not fully defined.",
+      "folder": "review-tools",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "prerelease": false,
+          "publishedAt": "2027-01-01T21:07:37+00:00",
+          "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/plugin/solidsprint.review-tools/v1.0.0",
+          "minSolidSprintVersion": "0.1.0",
+          "apiVersion": 1,
+          "package": {
+            "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/plugin/solidsprint.review-tools/v1.0.0/solidsprint.review-tools-1.0.0.zip",
+            "sha256": "f11eb4c4c1fc600ec3f2a1a84679c2c7762c91b3750d7597b7ee4530a5170908",
+            "size": 31366
           }
         }
       ]
