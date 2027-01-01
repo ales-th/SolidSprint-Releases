@@ -1,8 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:18:51.4281579+00:00",
+  "generatedAt": "2027-01-01T23:48:01.6338665+00:00",
   "core": {
     "releases": [
+      {
+        "version": "0.2.2",
+        "prerelease": false,
+        "publishedAt": "2027-01-01T23:47:02+00:00",
+        "notesUrl": "https://github.com/ales-th/SolidSprint-Releases/releases/tag/v0.2.2",
+        "installer": {
+          "url": "https://github.com/ales-th/SolidSprint-Releases/releases/download/v0.2.2/SolidSprint-Setup-0.2.2.exe",
+          "sha256": "17248ec51715a59e2c8011395a9620478f0d0f92bb8418f8fdb39e0302abb56a",
+          "size": 3563991
+        }
+      },
       {
         "version": "0.2.1",
         "prerelease": false,
